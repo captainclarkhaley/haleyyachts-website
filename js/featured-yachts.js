@@ -76,15 +76,15 @@ const featuredYachts = [
         page: ""
     },
     {
-        image: "",
-        name: "Featured Listing",
-        description: "Details about this featured yacht will appear here.",
+        image: "images/yachts/featured/riviera-5000-sport-yacht.jpg",
+        name: "New Riviera 5000 Sport Yacht Platinum Edition",
+        description: "World Premiere. Just over 53 feet with a full-beam master, an alfresco aft deck galley, a tender garage, and twin Volvo Penta IPS 800 with joystick docking. Two or three staterooms, sleeps six. Call Clark for build details.",
         link: "contact.html",
         linkText: "Inquire",
         pdf: "",
         kuula: "",
         youtube: "",
-        page: ""
+        page: "yachts/riviera-5000-sport-yacht.html"
     },
     {
         image: "",
