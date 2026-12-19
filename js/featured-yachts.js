@@ -32,14 +32,14 @@ const featuredYachts = [
         page: ""
     },
     {
-        image: "images/yachts/featured/70-hatteras-morgan-bertam-9.jpg",
-        name: "2024 Hatteras GT70 - $6,700,000",
-        description: "The GT 70 is built with a resin-infused hull for good strength-to-weight ratio. With her Caterpillar C-32 B power, CJR props, and twisted rudders, she can run at nearly 40k and cruises easily at 34. SeaKeeper stabilization offers 1st Class Boating!",
+        image: "images/yachts/featured/101-hargrave-dunia-profiles-01.jpg",
+        name: "2027 Riviera 5000 Sport Yacht -- New Model Just Released.",
+        description: "WORLD PREMIER for 2027! For many boating couples or families, the 5000 Sport Yacht represents the sweet spot of effortless entertaining, exhilarating performance and endless adventures. Choose a luxurious 2 or 3 cabin layout with 2 Ensuites.",
         link: "contact.html",
         linkText: "Inquire",
-        pdf: "documents/yachts/2024-Hatteras-GT70.pdf",
+        pdf: "",
         kuula: "",
-        youtube: "ja2pwlCHTHg",
+        youtube: "",
         page: ""
     },
     {
