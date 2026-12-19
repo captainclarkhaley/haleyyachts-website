@@ -32,7 +32,7 @@ const featuredYachts = [
         page: ""
     },
     {
-        image: "images/yachts/featured/101-hargrave-dunia-profiles-01.jpg",
+        image: "images/yachts/featured/riviera-5000-hero.jpg",
         name: "2027 Riviera 5000 Sport Yacht -- New Model Just Released.",
         description: "WORLD PREMIER for 2027! For many boating couples or families, the 5000 Sport Yacht represents the sweet spot of effortless entertaining, exhilarating performance and endless adventures. Choose a luxurious 2 or 3 cabin layout with 2 Ensuites.",
         link: "contact.html",
