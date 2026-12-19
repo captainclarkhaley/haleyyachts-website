@@ -40,7 +40,7 @@ const featuredYachts = [
         pdf: "",
         kuula: "",
         youtube: "",
-        page: ""
+        page: "yachts/riviera-5000-sport-yacht.html"
     },
     {
         image: "images/yachts/featured/2026-hcb-56-suenos-gix.png",
@@ -65,15 +65,15 @@ const featuredYachts = [
         page: ""
     },
     {
-        image: "images/yachts/featured/riviera-5000-sport-yacht.jpg",
-        name: "New Riviera 5000 Sport Yacht Platinum Edition",
-        description: "World Premiere. Just over 53 feet with a full-beam master, an alfresco aft deck galley, a tender garage, and twin Volvo Penta IPS 800 with joystick docking. Two or three staterooms, sleeps six. Call Clark for build details.",
+        image: "",
+        name: "Featured Listing",
+        description: "Details about this featured yacht will appear here.",
         link: "contact.html",
         linkText: "Inquire",
         pdf: "",
         kuula: "",
         youtube: "",
-        page: "yachts/riviera-5000-sport-yacht.html"
+        page: ""
     },
     {
         image: "",
