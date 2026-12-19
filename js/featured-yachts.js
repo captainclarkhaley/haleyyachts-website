@@ -33,7 +33,7 @@ const featuredYachts = [
     },
     {
         image: "images/yachts/featured/riviera-5000-hero.jpg",
-        name: "2027 Riviera 5000 Sport Yacht -- New Model Just Released.",
+        name: "New! Riviera 5000 Sport Yacht - 2027 & 2028 Models available",
         description: "WORLD PREMIER for 2027! For many boating couples or families, the 5000 Sport Yacht represents the sweet spot of effortless entertaining, exhilarating performance and endless adventures. Choose a luxurious 2 or 3 cabin layout with 2 Ensuites.",
         link: "contact.html",
         linkText: "Inquire",
