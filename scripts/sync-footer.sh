@@ -97,6 +97,8 @@ yachts/fringe-benefits.html
 yachts/fortunato.html
 yachts/offshore-48-island-girl.html
 yachts/riviera-4300-sports-express.html
+yachts/riviera-5000-sport-yacht.html
+yachts/riviera-5000-hold-a-2027-boat.html
 "
 
 CHANGED=0
