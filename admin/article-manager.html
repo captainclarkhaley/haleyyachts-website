@@ -3154,6 +3154,7 @@ function buildArticleHtml(data) {
     // generated article HTML.
     const S_JSONLD_OPEN = '<' + 'script type="application/ld+json">';
     const S_MAIN_TAG    = '<' + 'script src="../../js/main.js"><' + '/script>';
+    const S_ANALYTICS   = '<' + 'script src="../../js/analytics.js" defer><' + '/script>';
     const S_CLOSE       = '<' + '/script>';
     const END_BODY      = '</' + 'body>';
     const END_HTML      = '</' + 'html>';
@@ -3236,6 +3237,7 @@ function buildArticleHtml(data) {
       ]
     }
     ${S_CLOSE}
+    ${S_ANALYTICS}
 </head>
 <body>
 
