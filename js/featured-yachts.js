@@ -32,17 +32,6 @@ const featuredYachts = [
         page: ""
     },
     {
-        image: "images/yachts/featured/101-hargrave-dunia-profiles-01.jpg",
-        name: "2008 Hargrave 101 - $2,345,000",
-        description: "MISS DUNIA is maintained under continuous professional care and remains in turnkey operational condition. This yacht is one of the best maintained 101' Hargraves on the market. Her interior woodwork is museum quality joinery. You have to see her!",
-        link: "contact.html",
-        linkText: "Inquire",
-        pdf: "documents/yachts/2008-Hargrave-Raised_Pilothouse.pdf",
-        kuula: "",
-        youtube: "",
-        page: ""
-    },
-    {
         image: "images/yachts/featured/70-hatteras-morgan-bertam-9.jpg",
         name: "2024 Hatteras GT70 - $6,700,000",
         description: "The GT 70 is built with a resin-infused hull for good strength-to-weight ratio. With her Caterpillar C-32 B power, CJR props, and twisted rudders, she can run at nearly 40k and cruises easily at 34. SeaKeeper stabilization offers 1st Class Boating!",
@@ -85,6 +74,17 @@ const featuredYachts = [
         kuula: "",
         youtube: "",
         page: "yachts/riviera-5000-sport-yacht.html"
+    },
+    {
+        image: "",
+        name: "Featured Listing",
+        description: "Details about this featured yacht will appear here.",
+        link: "contact.html",
+        linkText: "Inquire",
+        pdf: "",
+        kuula: "",
+        youtube: "",
+        page: ""
     },
     {
         image: "",
