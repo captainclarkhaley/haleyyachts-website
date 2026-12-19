@@ -25,6 +25,17 @@
         y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
     })(window, document, 'clarity', 'script', CLARITY_ID);
 
+    // ---------- HubSpot tracking (Clark's own portal, not One Water's) ----------
+    if (!document.getElementById('hs-script-loader')) {
+        var hs = document.createElement('script');
+        hs.type = 'text/javascript';
+        hs.id = 'hs-script-loader';
+        hs.async = true;
+        hs.defer = true;
+        hs.src = '//js-na2.hs-scripts.com/248422040.js';
+        document.head.appendChild(hs);
+    }
+
     // ---------- Helpers ----------
     function track(eventName, params) {
         try {
